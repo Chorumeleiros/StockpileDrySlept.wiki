@@ -1,0 +1,1 @@
+![Sicone logo](https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/sicone_logo.png)
