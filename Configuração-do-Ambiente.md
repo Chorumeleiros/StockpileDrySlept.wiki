@@ -14,9 +14,11 @@ Depois adicione `%M2_HOME%\bin` à variável `Path`.
 
 Após isso use o comando `mvn -version` no terminal para confirmar a instalação.
 
-##### Criando um projeto Maven
+Caso apareça um erro dizendo que o `JAVA_HOME` não foi encontrado no ambiente, crie uma nova variável chamada `JAVA_HOME` (sem excluir a anterior) e adicione o caminho do jdk. 
 
-No **EclipseEE**, crie um projeto **Maven**.
+#### Criando um projeto Maven
+
+No **Eclipse EE**, crie um projeto **Maven**.
 
 <img src="https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/g1.jpg" alt="Img-1" width="380" height="380">
 
