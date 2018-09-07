@@ -2,7 +2,17 @@
 
 #### Instalando e configurando o Maven
 
+É necessário ter o **[JDK](https://www.oracle.com/technetwork/java/javase/downloads/index.html)** instalado, a variável de ambiente `JAVA_HOME` já definida e baixar o **[binary zip archive](maven.apache.org/download.cgi)** do **Maven**. Algo parecido com `apache-maven-3.5.4-bin.zip`.
 
+Crie a variável `M2_HOME` e o caminho para a pasta do Maven.
+
+<img src="https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/mv1.png" alt="MVN-1" width="380" height="380">
+
+Depois adicione `%M2_HOME%\bin` à variável `Path`.
+
+<img src="https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/mv2.png" alt="MVN-1" width="380" height="380">
+
+Após isso use o comando `mvn -version` no terminal para confirmar a instalação.
 
 ##### Criando um projeto Maven
 
