@@ -61,4 +61,5 @@ Deve aparecer um aviso sobre o `Java Build Path`. Abra o arquivo `pom.xml` e adi
 ##### Adicionando o Hibernate
 
 
-Referência: http://luizricardo.org/2014/06/instalando-configurando-e-usando-o-maven-para-gerenciar-suas-dependencias-e-seus-projetos-java/
+>Referência: http://luizricardo.org/2014/06/instalando-configurando-e-usando-o-maven-para-gerenciar-suas-dependencias-e->seus-projetos-java/
+>http://maven.apache.org/guides/getting-started/maven-in-five-minutes.html
