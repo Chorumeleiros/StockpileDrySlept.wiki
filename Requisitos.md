@@ -21,7 +21,7 @@
   <thead>
   <tbody>
     <tr>
-      <td colspan="2"> </td>
+      <td colspan="2">Na tela inicial aparecerá uma lista com os produtos em estoque. Haverá uma opção para incluir novos produtos fornecendo ao sistema seu código, nome, descrição e quantidade. Caso o código já exista em estoque, apenas a quantidade será adicionada. O fornecedor deve ser selecionado em uma lista, previamente cadastrados pelo administrador. Uma mensagem de que a inclusão foi concluída com sucesso deve ser exibida, caso não haja problemas. Caso contrário, uma mensagem de erro deve ser exibida.</td>
     </tr>
     <tr>
       <td><b>Ator</b></td>
@@ -30,34 +30,238 @@
     </tr>
     <tr>
       <td><b>RNF1.1</b></td>
-      <td> </td>
+      <td>Para a inclusão de produtos no estoque, o código, nome, descrição e quantidade devem ser fornecidos pelo funcionário. O fornecedor será selecionado em uma lista, já cadastrados pelo administrador do sistema.</td>
     </tr>
     </tr>
     <tr>
       <td><b>RNF1.2</b></td>
-      <td> </td>
+      <td>Se o código já existir, apenas a quantidade deve ser adicionada ao item.</td>
     </tr>
     <tr>
       <td><b>RNF1.3</b></td>
+      <td>Após confirmar a inclusão, uma mensagem de que a inclusão foi feita com sucesso deve ser exibida. Se houver alguma falha, uma mensagem de erro deve ser exibida.</td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>RF3, RF4</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF2</b></th>
+      <th><b>Fazer pedido</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Usuário do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF2.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF2.2</b></td>
       <td> </td>
     </tr>
     <tr>
-      <td><b>RNF1.4</b></td>
-      <td> </td>
-    </tr>
-    <tr>
-      <td><b>RNF1.5</b></td>
-      <td> </td>
-    </tr>
-    <tr>
-      <td><b>RNF1.6</b></td>
+      <td><b>RNF2.3</b></td>
       <td> </td>
     </tr>
     <tr>
       <td><b>Dependências</b></td>
+      <td>RF1, RF3, RF5</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF3</b></th>
+      <th><b>Incluir funcionário</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF3.1</b></td>
       <td> </td>
     </tr>
-  </tbody>
+    </tr>
+    <tr>
+      <td><b>RNF3.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF3.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF4</b></th>
+      <th><b>Incluir fornecedor</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF4.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF4.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF4.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF5</b></th>
+      <th><b>Incluir cliente</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF5.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF5.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF5.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF6</b></th>
+      <th><b>Consultar estoque</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Usuário do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF6.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF6.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF6.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>RF1, RF3</td>
+    </tr>
+      </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF7</b></th>
+      <th><b>Consultar pedido</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Usuário do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF7.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF7.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF7.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>RF2, RF3</td>
+    </tr>
+      </tbody>
 </table>
 
 ### Requisitos descritivos
