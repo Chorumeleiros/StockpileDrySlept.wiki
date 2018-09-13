@@ -12,7 +12,53 @@
 
 ### Requisitos de sistema
 
-
+<table>
+  <thead>
+    <tr>
+      <th><b>RF1</b></th>
+      <th><b>Incluir produto</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2"> </td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Usuário do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF1.1</b></td>
+      <td> </td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF1.2</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF1.3</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF1.4</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF1.5</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>RNF1.6</b></td>
+      <td> </td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td> </td>
+    </tr>
+  </tbody>
+</table>
 
 ### Requisitos descritivos
 
