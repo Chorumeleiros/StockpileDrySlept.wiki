@@ -253,3 +253,5 @@
 Antes de qualquer ação dentro do sistema de estoque, o funcionário deve acessá-lo com seu ID e senha, previamente cadastrados pelo administrador do sistema. Após o acesso, a tela de estoque exibirá uma lista com os itens e suas respectivas quantidades e a opção pedido, onde é possível gerar e consultar o pedido. Na tela de consulta de pedido, uma lista com números de pedidos aparecerá, podendo ser consultada também por um número específico de pedido. Na tela de pedido, para incluir um produto na lista, o mesmo pode ser pesquisado por código ou nome e também deve ser selecionado em uma lista o cliente. O número de pedido será atribuído automaticamente pelo sistema. Os itens só serão deduzidos do estoque após a finalização do pedido. 	Os clientes e fornecedores serão cadastrados apenas pelo administrador do sistema.
 
 ### Caso de uso
+
+![Caso de Uso](https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/Sicone%20UC.png)
