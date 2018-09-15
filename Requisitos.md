@@ -110,6 +110,10 @@
       <td>O ID de funcionário é único para cada funcionário.</td>
     </tr>
     <tr>
+      <td><b>RNF3.3</b></td>
+      <td>Na tela de inclusão de funcionários haverá uma lista com todos os funcionários registrados.</td>
+    </tr>
+    <tr>
       <td><b>Dependências</b></td>
       <td>-</td>
     </tr>
@@ -142,6 +146,10 @@
       <td>O CNPJ é único para um mesmo nome de empresa.</td>
     </tr>
     <tr>
+      <td><b>RNF4.3</b></td>
+      <td>Na tela de inclusão de fornecedores haverá uma lista com todos os funcionários registrados.</td>
+    </tr>
+    <tr>
       <td><b>Dependências</b></td>
       <td>-</td>
     </tr>
@@ -172,6 +180,10 @@
     <tr>
       <td><b>RNF5.2</b></td>
       <td>Um cliente pode ter apenas um CPF.</td>
+    </tr>
+    <tr>
+      <td><b>RNF5.3</b></td>
+      <td>Na tela de inclusão de clientes haverá uma lista com todos os funcionários registrados.</td>
     </tr>
     <tr>
       <td><b>Dependências</b></td>
