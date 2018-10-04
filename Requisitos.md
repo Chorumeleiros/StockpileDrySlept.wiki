@@ -113,4 +113,9 @@ Antes de qualquer ação dentro do sistema de estoque, o funcionário deve acess
       <td><b>RNF3.2</b></td>
       <td>O ID de funcionário é único para cada funcionário.</td>
     </tr>
+  </tbody>
+</table>
 
+### Caso de uso
+
+![Sicone UC](https://github.com/dekxside/StockpileDrySlept/blob/master/Misc/Sicone%20UC.png)
