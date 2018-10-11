@@ -113,6 +113,150 @@ Antes de qualquer ação dentro do sistema de estoque, o funcionário deve acess
       <td><b>RNF3.2</b></td>
       <td>O ID de funcionário é único para cada funcionário.</td>
     </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+  </tbody>
+
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF4</b></th>
+      <th><b>Incluir fornecedor</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2">O fornecedor será incluído pelo administrador fornecendo ao sistema seu CNPJ e nome da empresa, sendo possível ter apenas um nome de empresa vinculado a um mesmo CNPJ.</td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF4.1</b></td>
+      <td>Para incluir um fornecedor, o administrador deve fornecer ao sistema o CNPJ e nome da empresa.</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF4.2</b></td>
+      <td>O CNPJ é único para um mesmo nome de empresa.</td>
+    </tr>
+    <tr>
+      <td><b>RNF4.3</b></td>
+      <td>Na tela de inclusão de fornecedores haverá uma lista com todos os funcionários registrados.</td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+  </tbody>
+
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF5</b></th>
+      <th><b>Incluir cliente</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2">O cliente será incluído pelo administrador fornecendo ao sistema seu CPF e nome. Um cliente pode ter apenas um CPF.</td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF5.1</b></td>
+      <td>Para incluir um cliente, o administrador deve fornecer ao sistema seu CPF e nome.</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF5.2</b></td>
+      <td>Um cliente pode ter apenas um CPF.</td>
+    </tr>
+    <tr>
+      <td><b>RNF5.3</b></td>
+      <td>Na tela de inclusão de clientes haverá uma lista com todos os funcionários registrados.</td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>-</td>
+    </tr>
+  </tbody>
+
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF6</b></th>
+      <th><b>Consultar estoque</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2">Na tela inicial haverá uma lista com todos os produtos do estoque e também haverá uma opção para pesquisar itens individualmente por código ou nome. Caso o item não exista, uma mensagem de erro deve ser exibida.</td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF6.1</b></td>
+      <td>Uma lista com todos os produtos do estoque será exibida na tela inicial.</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF6.2</b></td>
+      <td>Os itens podem ser pesquisados por seu código ou nome.</td>
+    </tr>
+    <tr>
+      <td><b>RNF6.3</b></td>
+      <td>Se o item não existir, uma mensagem de erro deve ser exibida.</td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>RF1, RF3</td>
+    </tr>
+  </tbody>
+
+
+<table>
+  <thead>
+    <tr>
+      <th><b>RF7</b></th>
+      <th><b>Consultar pedido</b></th>
+    </tr>
+  <thead>
+  <tbody>
+    <tr>
+      <td colspan="2">Na tela de pedidos haverá uma lista com os pedidos e também haverá uma opção para pesquisar pedidos individualmente por número de pedido. Caso o número de pedido seja inválido, uma mensagem de erro deve ser exibida.</td>
+    </tr>
+    <tr>
+      <td><b>Ator</b></td>
+      <td>Administrador do sistema</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF7.1</b></td>
+      <td>Os pedidos podem ser consultados apenas por seu número de pedido.</td>
+    </tr>
+    </tr>
+    <tr>
+      <td><b>RNF7.2</b></td>
+      <td>Se o número de pedido foi inválido, uma mensagem de erro deve ser exibida.</td>
+    </tr>
+    <tr>
+      <td><b>Dependências</b></td>
+      <td>RF2, RF3</td>
+    </tr>
   </tbody>
 </table>
 
